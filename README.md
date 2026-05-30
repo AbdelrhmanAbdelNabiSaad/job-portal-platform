@@ -44,7 +44,17 @@ src/
 │   ├── layout/
 │   │   └── Layout.jsx
 │   ├── ui/
-│   │   └── index.jsx      # Button, Input, Badge, Card, Skeleton...
+│   │   └── Badge.jsx
+│   │   └── Button.jsx
+│   │   └── Card.jsx
+│   │   └── EmptyState.jsx
+│   │   └── ErrorState.jsx
+│   │   └── Input.jsx
+│   │   └── Select.jsx
+│   │   └── Textarea.jsx
+│   │   └── Spinner.jsx
+│   │   └── StatCard.jsx
+│   │   └── SkeletonCard.jsx
 │   └── jobs/
 │       ├── JobCard.jsx
 │       ├── FilterSidebar.jsx
@@ -92,8 +102,8 @@ npm run dev
 
 | Role | Email | Password |
 |------|-------|----------|
-| Job Seeker | ahmed@example.com | 123456 |
-| Employer | sara@example.com | 123456 |
+| Job Seeker | ahmed@example.com | Ahmed1234 |
+| Employer | sara@example.com | Sara1234 |
 
 ##  Connect Real Backend
 
